@@ -17,6 +17,7 @@
 
 **Frameworks & Technologies:**
 - Django
+- React
 - HTML
 - CSS
 - JavaScript
